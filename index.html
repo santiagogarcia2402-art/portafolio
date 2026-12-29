@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#070709">
+  <title>Santiago García — Portafolio de Diseño Digital</title>
+  <meta name="description" content="Portafolio de David Santiago García Montenegro (Santiago García), estudiante de 7.º semestre de Diseño Digital en la Universidad Sergio Arboleda en Bogotá. Diseño UX/UI, branding, desarrollo web, motion graphics y social media.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070709'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%23720000' stroke-width='2.5'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23f4f1ea' font-family='sans-serif' font-weight='900' font-size='26'%3ESG%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@300;400;500;600;700&family=Kanit:wght@700;800;900&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- Subtle film grain overlay -->
+  <div class="page-grain" aria-hidden="true"></div>
+
+  <!-- 1. Header minimalista (estilo Vante) -->
+  <header class="site-header" id="site-header">
+    <div class="site-header__left">
+      <a class="brand" href="#inicio" aria-label="Santiago García — Inicio">SANTIAGO GARCÍA</a>
+      <span class="id-badge">7.º SEM · UNIVERSIDAD SERGIO ARBOLEDA</span>
+    </div>
+
+    <div class="site-header__actions">
+      <a class="pill-outline pill-outline--dot" href="#contacto">
+        <i aria-hidden="true"></i>
+        <span>HABLEMOS</span>
+      </a>
+      <button
+        type="button"
+        class="pill-outline pill-outline--menu"
+        id="menu-toggle"
+        aria-controls="nav-overlay"
+        aria-expanded="false"
+        aria-label="Abrir menú de navegación">
+        <span>MENÚ</span>
+        <b aria-hidden="true"></b>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menú editorial a pantalla completa -->
+  <div class="nav-overlay" id="nav-overlay" inert>
+    <div class="nav-overlay__inner">
+      <div class="nav-overlay__top">
+        <span class="mono-meta">NAVEGACIÓN // SANTIAGO GARCÍA</span>
+        <span class="mono-meta">BOGOTÁ, COLOMBIA</span>
+      </div>
+      <nav class="nav-overlay__links" aria-label="Navegación principal">
+        <a href="#proyectos" style="--i: 0"><span class="nav-overlay__num">01</span><span>Proyectos</span></a>
+        <a href="#sobre-mi" style="--i: 1"><span class="nav-overlay__num">02</span><span>Sobre mí</span></a>
+        <a href="#servicios" style="--i: 2"><span class="nav-overlay__num">03</span><span>Servicios</span></a>
+        <a href="#contacto" style="--i: 3"><span class="nav-overlay__num">04</span><span>Contacto</span></a>
+      </nav>
+      <div class="nav-overlay__foot">
+        <a href="mailto:dsantiago2402@gmail.com">dsantiago2402@gmail.com</a>
+        <a href="https://wa.me/573223575651" target="_blank" rel="noopener">+57 322 357 5651 ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="contenido">
+    <!-- 2. Hero Section (Titular carmesí PORTAFOLIO + Retrato orgánico con máscara + Vante base) -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__atmosphere" aria-hidden="true"></div>
+      <div class="hero__cross" aria-hidden="true"><i>+</i></div>
+
+      <div class="hero__inner">
+        <div class="hero__title-wrap appear appear--rise" style="--d: .06s">
+          <h1 class="hero__title crimson-text" id="hero-title" data-fit-width>PORTAFOLIO</h1>
+        </div>
+
+        <!-- Retrato real con glow vinotinto sutil y máscara suave en los bordes -->
+        <div class="hero__portrait-stage">
+          <div class="magnet-wrap" id="magnet-wrap">
+            <div class="magnet-inner appear appear--portrait" style="--d: .2s" id="magnet-inner">
+              <div class="hero-portrait-glow" aria-hidden="true"></div>
+              <img
+                class="hero-portrait"
+                src="assets/img/porta%20(1).png"
+                alt="Retrato de David Santiago García Montenegro"
+                decoding="async"
+                fetchpriority="high">
+            </div>
+          </div>
+        </div>
+
+        <!-- Base en 3 columnas (estilo Vante) -->
+        <div class="hero__bottom appear appear--soft" style="--d: .34s">
+          <p class="hero__statement">
+            Diseño interfaces, marcas y movimiento que funcionan en el mundo real.
+          </p>
+          <div class="hero__disciplines" aria-label="Disciplinas">
+            UX/UI<s>/</s>FRONT-END<s>/</s>MOTION<s>/</s>SOCIAL
+          </div>
+          <div class="hero__cta-wrap">
+            <a class="btn-solid btn-solid--wine" href="#proyectos">
+              <span>VER PROYECTOS</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Marquee visual doble al hacer scroll (imágenes reales) -->
+    <section class="marquee-section" id="marquee-section" aria-label="Muestra visual de proyectos">
+      <div class="marquee-rows">
+        <div class="marquee-viewport">
+          <div class="marquee-row" id="marquee-row-1"></div>
+        </div>
+        <div class="marquee-viewport">
+          <div class="marquee-row" id="marquee-row-2"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Sección Sobre mí (Revelación letra por letra) -->
+    <section class="about-section" id="sobre-mi" aria-labelledby="about-heading">
+      <div class="about-corner about-corner--tl" aria-hidden="true">+ 04°39'N · 74°03'W</div>
+      <div class="about-corner about-corner--tr" aria-hidden="true">DISEÑO DIGITAL · 7.º SEM</div>
+      <div class="about-corner about-corner--bl" aria-hidden="true">UNIV. SERGIO ARBOLEDA</div>
+      <div class="about-corner about-corner--br" aria-hidden="true">BOGOTÁ // COLOMBIA</div>
+
+      <div class="about-content">
+        <h2 class="display-heading crimson-text" id="about-heading" data-reveal>SOBRE MÍ</h2>
+
+        <p class="about-text" id="about-animated-text">
+          Soy David Santiago García Montenegro, estudiante de séptimo semestre de Diseño Digital en la Universidad Sergio Arboleda en Bogotá. Combino diseño UX/UI, desarrollo web real en producción, contenido para redes y motion graphics. Integro IA para agilizar procesos, pero el criterio visual y el acabado final siempre los dirijo yo.
+        </p>
+
+        <div data-reveal style="--d: 120ms">
+          <a class="btn-solid btn-solid--wine" href="#contacto">
+            <span>HABLEMOS</span>
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Sección Servicios / Capacidades en FONDO BLANCO HUESO #F4F1EA -->
+    <section class="services-section" id="servicios" aria-labelledby="services-heading">
+      <canvas class="services-dots" id="services-dots" aria-hidden="true"></canvas>
+      <div class="services-inner">
+        <div class="services-heading-wrap">
+          <h2 class="display-heading display-heading--dark" id="services-heading" data-reveal>SERVICIOS</h2>
+        </div>
+
+        <ol class="services-list">
+          <li class="service-row" data-reveal>
+            <span class="service-num" aria-hidden="true">01</span>
+            <div class="service-info">
+              <h3 class="service-name"><span>Diseño Web &amp; UI/UX</span><i class="service-arrow" aria-hidden="true">→</i></h3>
+              <p class="service-desc">Interfaces claras, prototipos en Figma y sitios web reales en HTML, CSS y JS.</p>
+            </div>
+          </li>
+
+          <li class="service-row" data-reveal>
+            <span class="service-num" aria-hidden="true">02</span>
+            <div class="service-info">
+              <h3 class="service-name"><span>Motion Graphics</span><i class="service-arrow" aria-hidden="true">→</i></h3>
+              <p class="service-desc">Piezas verticales y edición dinámica en After Effects y Photoshop orientadas a retención y vistas.</p>
+            </div>
+          </li>
+
+          <li class="service-row" data-reveal>
+            <span class="service-num" aria-hidden="true">03</span>
+            <div class="service-info">
+              <h3 class="service-name"><span>Branding &amp; Identidad</span><i class="service-arrow" aria-hidden="true">→</i></h3>
+              <p class="service-desc">Sistemas visuales coherentes, tipografía y dirección de arte para marcas y productos digitales.</p>
+            </div>
+          </li>
+
+          <li class="service-row" data-reveal>
+            <span class="service-num" aria-hidden="true">04</span>
+            <div class="service-info">
+              <h3 class="service-name"><span>Social Media Design</span><i class="service-arrow" aria-hidden="true">→</i></h3>
+              <p class="service-desc">Sistematización de grillas y contenido visual de alto impacto para Instagram y redes sociales.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="services-stack" data-reveal aria-label="Herramientas y tecnologías">
+          <ul class="stack-icons">
+            <li class="stack-icon--figma"><img src="assets/img/figma.webp" alt="Figma" title="Figma"></li>
+            <li><img src="assets/img/photoshop.webp" alt="Adobe Photoshop" title="Adobe Photoshop"></li>
+            <li><img src="assets/img/illustrator.webp" alt="Adobe Illustrator" title="Adobe Illustrator"></li>
+            <li><img src="assets/img/after.webp" alt="Adobe After Effects" title="Adobe After Effects"></li>
+            <li class="stack-icon--canva"><img src="assets/img/canva.png" alt="Canva" title="Canva"></li>
+            <li><img src="assets/img/HTML5_logo_and_wordmark.svg.webp" alt="HTML5" title="HTML5"></li>
+            <li><img src="assets/img/css.webp" alt="CSS3" title="CSS3"></li>
+            <li><img src="assets/img/java.webp" alt="JavaScript" title="JavaScript"></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Sección Proyectos — Tarjetas Apilables Animadas (Sticky Stacking Cards) -->
+    <section class="projects-section" id="proyectos" aria-labelledby="projects-heading">
+      <div class="projects-intro">
+        <span class="mono-meta">TRABAJO SELECCIONADO // 2025—2026</span>
+        <h2 class="display-heading crimson-text" id="projects-heading" data-reveal>PROYECTOS</h2>
+      </div>
+
+      <div class="projects-stack" id="projects-stack">
+      <!-- CARD 01: G&M Gestión Legal S.A.S. -->
+      <div class="project-slot">
+      <article class="work-band project-stack-card" id="proyecto-gm" data-project-index="0">
+        <header class="work-band__head" data-reveal>
+          <div class="work-band__left">
+            <span class="work-band__num">01</span>
+            <div class="work-band__title-group">
+              <span class="work-band__role">Branding · Identidad Visual · Web en Producción · 2026</span>
+              <h3 class="work-band__title">G&amp;M Gestión Legal S.A.S.</h3>
+              <div class="work-swatches" aria-label="Paleta de marca G&amp;M">
+                <button type="button" class="editorial-swatch" data-copy-hex="#082a46" title="Copiar #082a46">
+                  <span class="editorial-swatch__bar" style="background: #082a46"></span>
+                  <span class="editorial-swatch__code">#082a46</span>
+                  <span class="editorial-swatch__name">Azul marino</span>
+                </button>
+                <button type="button" class="editorial-swatch" data-copy-hex="#ccb354" title="Copiar #ccb354">
+                  <span class="editorial-swatch__bar" style="background: #ccb354"></span>
+                  <span class="editorial-swatch__code">#ccb354</span>
+                  <span class="editorial-swatch__name">Dorado</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="work-band__right">
+            <p class="work-band__desc">
+              Construcción integral de identidad de marca (monograma GM, tipografía editorial y paleta institucional) junto con el diseño y desarrollo web en HTML, CSS y JS desplegado en Vercel.
+            </p>
+            <div class="work-band__links">
+              <button type="button" class="editorial-link" data-open-case="gm">Ver caso completo →</button>
+              <a class="editorial-link editorial-link--primary" href="https://gm-gestion-legal.vercel.app/" target="_blank" rel="noopener">Visitar sitio en vivo →</a>
+            </div>
+          </div>
+        </header>
+
+        <div class="work-gallery work-gallery--gm" data-reveal>
+          <div class="gm-row-top">
+            <figure class="media-frame media-frame--gm-home" data-open-case="gm" role="button" tabindex="0" aria-label="Abrir caso completo de G&amp;M Gestión Legal S.A.S.">
+              <img src="assets/img/gm-home.png" alt="Vista escritorio principal del sitio web G&amp;M Gestión Legal S.A.S." loading="lazy" decoding="async">
+            </figure>
+            <figure class="media-frame media-frame--gm-logo" data-open-case="gm" role="button" tabindex="0" aria-label="Ver identidad de marca de G&amp;M Gestión Legal S.A.S.">
+              <img src="assets/img/gm-logo.png" alt="Logotipo institucional con monograma GM en dorado sobre azul marino oscuro" loading="lazy" decoding="async">
+            </figure>
+          </div>
+          <div class="gm-row-bottom">
+            <figure class="media-frame media-frame--gm-2" data-open-case="gm" role="button" tabindex="0" aria-label="Ver vista secundaria de G&amp;M Gestión Legal S.A.S.">
+              <img src="assets/img/gm-2.png" alt="Vista escritorio secundaria del sitio web G&amp;M Gestión Legal S.A.S." loading="lazy" decoding="async">
+            </figure>
+            <figure class="media-frame media-frame--gm-phone" data-open-case="gm" role="button" tabindex="0" aria-label="Ver vista móvil 1 de G&amp;M Gestión Legal S.A.S.">
+              <img src="assets/img/gm-respo.png" alt="Vista móvil responsive 1 de G&amp;M Gestión Legal S.A.S." loading="lazy" decoding="async">
+            </figure>
+            <figure class="media-frame media-frame--gm-phone" data-open-case="gm" role="button" tabindex="0" aria-label="Ver vista móvil 2 de G&amp;M Gestión Legal S.A.S.">
+              <img src="assets/img/gm-respo2.png" alt="Vista móvil responsive 2 de G&amp;M Gestión Legal S.A.S." loading="lazy" decoding="async">
+            </figure>
+          </div>
+        </div>
+      </article>
+      </div>
+
+      <!-- CARD 02: QuickPlay -->
+      <div class="project-slot">
+      <article class="work-band project-stack-card" id="proyecto-quickplay" data-project-index="1">
+        <header class="work-band__head" data-reveal>
+          <div class="work-band__left">
+            <span class="work-band__num">02</span>
+            <div class="work-band__title-group">
+              <span class="work-band__role">Branding · Identidad Visual · UX/UI · Prototipo · 2025</span>
+              <h3 class="work-band__title">QuickPlay</h3>
+              <div class="work-swatches" aria-label="Paleta de marca QuickPlay">
+                <button type="button" class="editorial-swatch" data-copy-hex="#f9da12" title="Copiar #f9da12">
+                  <span class="editorial-swatch__bar" style="background: #f9da12"></span>
+                  <span class="editorial-swatch__code">#f9da12</span>
+                </button>
+                <button type="button" class="editorial-swatch" data-copy-hex="#070807" title="Copiar #070807">
+                  <span class="editorial-swatch__bar" style="background: #070807"></span>
+                  <span class="editorial-swatch__code">#070807</span>
+                </button>
+                <button type="button" class="editorial-swatch" data-copy-hex="#f7f7f7" title="Copiar #f7f7f7">
+                  <span class="editorial-swatch__bar" style="background: #f7f7f7"></span>
+                  <span class="editorial-swatch__code">#f7f7f7</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="work-band__right">
+            <p class="work-band__desc">
+              Construcción completa de identidad de marca desde cero (logotipo, paleta #f9da12 / #070807 / #f7f7f7 y sistema visual) junto con el prototipo UX/UI que recomienda videojuegos según el tiempo semanal disponible (2H, 6H, 15H+).
+            </p>
+            <div class="work-band__links">
+              <button type="button" class="editorial-link" data-open-case="quickplay">Ver caso completo →</button>
+              <a class="editorial-link editorial-link--primary" href="https://www.figma.com/proto/ikFDzVA7LcrRYB8jirYChm?node-id=0-1&t=iFcuNgpwkoLhrsOB-6" target="_blank" rel="noopener">Ver prototipo en Figma →</a>
+            </div>
+          </div>
+        </header>
+
+        <div class="work-gallery work-gallery--quickplay" data-reveal>
+          <figure class="media-frame media-frame--qp-card-logo" data-open-case="quickplay" role="button" tabindex="0" aria-label="Ver identidad y logotipo oficial de QuickPlay">
+            <img src="assets/img/logo.png" alt="Logotipo oficial de QuickPlay sobre fondo oscuro" loading="lazy" decoding="async">
+          </figure>
+          <figure class="media-frame media-frame--qp-card-main" data-open-case="quickplay" role="button" tabindex="0" aria-label="Ver vista escritorio y grilla de QuickPlay">
+            <img src="assets/img/quick3.png" alt="Vista escritorio y grilla de videojuegos en QuickPlay" loading="lazy" decoding="async">
+          </figure>
+          <figure class="media-frame media-frame--qp-card-phone" data-open-case="quickplay" role="button" tabindex="0" aria-label="Ver vista móvil responsive de QuickPlay">
+            <img src="assets/img/quickrespo2.png" alt="Vista móvil responsive de QuickPlay" loading="lazy" decoding="async">
+          </figure>
+          <figure class="media-frame media-frame--qp-card-poster" data-open-case="quickplay" role="button" tabindex="0" aria-label="Ver mockup móvil de la app QuickPlay">
+            <img src="assets/img/image%20(5).png" alt="Mockup de la aplicación QuickPlay en teléfono móvil" loading="lazy" decoding="async">
+          </figure>
+          <figure class="media-frame media-frame--qp-card-poster" data-open-case="quickplay" role="button" tabindex="0" aria-label="Ver póster promocional de QuickPlay">
+            <img src="assets/img/POSTER%20QUICKPLAY%20(1).png" alt="Póster promocional y sistema visual de QuickPlay" loading="lazy" decoding="async">
+          </figure>
+        </div>
+      </article>
+      </div>
+
+      <!-- CARD 03: Motion Graphics Deportivos -->
+      <div class="project-slot">
+      <article class="work-band project-stack-card" id="proyecto-motion" data-project-index="2">
+        <header class="work-band__head" data-reveal>
+          <div class="work-band__left">
+            <span class="work-band__num">03</span>
+            <div class="work-band__title-group">
+              <span class="work-band__role">Motion Graphics · 53.250 vistas acumuladas en 3 piezas</span>
+              <h3 class="work-band__title">Motion Graphics Deportivos</h3>
+            </div>
+          </div>
+
+          <div class="work-band__right">
+            <p class="work-band__desc">
+              Proyecto personal creado para redes sociales —especialmente TikTok— con el objetivo de practicar composición, ritmo y animación en video corto. Tuvo un gran impacto orgánico, alcanzando 53.250 vistas acumuladas entre las 3 piezas publicadas.
+            </p>
+            <div class="work-band__links">
+              <button type="button" class="editorial-link" data-open-case="motion">Ver caso completo →</button>
+              <a class="editorial-link editorial-link--primary" href="https://www.tiktok.com/@operevisive7" target="_blank" rel="noopener">Ver en TikTok →</a>
+            </div>
+          </div>
+        </header>
+
+        <div class="work-gallery work-gallery--reels" data-reveal>
+          <figure class="reel-frame">
+            <video autoplay muted loop playsinline controls preload="metadata" aria-label="Pieza de motion graphics deportivo: América Final">
+              <source src="assets/video/america%20final.mp4" type="video/mp4">
+            </video>
+            <figcaption class="reel-frame__cap">01 // AMÉRICA FINAL · 9:16</figcaption>
+          </figure>
+
+          <figure class="reel-frame">
+            <video autoplay muted loop playsinline controls preload="metadata" aria-label="Pieza de motion graphics deportivo: Fluminense vs América">
+              <source src="assets/video/flu%20vs%20amer_4.mp4" type="video/mp4">
+            </video>
+            <figcaption class="reel-frame__cap">02 // FLU VS AMÉRICA · 9:16</figcaption>
+          </figure>
+
+          <figure class="reel-frame">
+            <video autoplay muted loop playsinline controls preload="metadata" aria-label="Pieza de motion graphics deportivo: América vs Santa Fe">
+              <source src="assets/video/ame%20vs%20san.mp4" type="video/mp4">
+            </video>
+            <figcaption class="reel-frame__cap">03 // AMÉRICA VS SAN · 9:16</figcaption>
+          </figure>
+        </div>
+      </article>
+      </div>
+
+      <!-- CARD 04: Nakawé — Aventura Extrema -->
+      <div class="project-slot">
+      <article class="work-band project-stack-card" id="proyecto-nakawe" data-project-index="3">
+        <header class="work-band__head" data-reveal>
+          <div class="work-band__left">
+            <span class="work-band__num">04</span>
+            <div class="work-band__title-group">
+              <span class="work-band__role">Social Media Design · Freelance · 2025</span>
+              <h3 class="work-band__title">Nakawé — Aventura Extrema</h3>
+            </div>
+          </div>
+
+          <div class="work-band__right">
+            <p class="work-band__desc">
+              Sistematización de contenido visual para Instagram adaptándome a una identidad de marca heredada: grillas claras, jerarquía tipográfica y coherencia visual entre rutas y talleres.
+            </p>
+            <div class="work-band__links">
+              <button type="button" class="editorial-link editorial-link--primary" data-open-case="nakawe">Ver caso completo →</button>
+            </div>
+          </div>
+        </header>
+
+        <div class="work-gallery work-gallery--nakawe" data-reveal>
+          <figure class="media-frame media-frame--sq" data-open-case="nakawe" role="button" tabindex="0" aria-label="Ver pieza Viaja con nosotros de Nakawé">
+            <img src="assets/img/1.png" alt="Publicación de Instagram para Nakawé: Viaja con nosotros" loading="lazy" decoding="async">
+            <figcaption class="media-frame__cap">Viaja con nosotros</figcaption>
+          </figure>
+
+          <figure class="media-frame media-frame--sq" data-open-case="nakawe" role="button" tabindex="0" aria-label="Ver pieza Cuevas del Edén de Nakawé">
+            <img src="assets/img/3.png" alt="Publicación de Instagram para Nakawé: Cuevas del Edén" loading="lazy" decoding="async">
+            <figcaption class="media-frame__cap">Cuevas del Edén</figcaption>
+          </figure>
+
+          <figure class="media-frame media-frame--sq" data-open-case="nakawe" role="button" tabindex="0" aria-label="Ver pieza Ruta Suativa de Nakawé">
+            <img src="assets/img/image%20(11).png" alt="Publicación de Instagram para Nakawé: Ruta Suativa" loading="lazy" decoding="async">
+            <figcaption class="media-frame__cap">Ruta Suativa</figcaption>
+          </figure>
+
+          <figure class="media-frame media-frame--sq" data-open-case="nakawe" role="button" tabindex="0" aria-label="Ver pieza Laguna del Alar de Nakawé">
+            <img src="assets/img/image%20(9).png" alt="Publicación de Instagram para Nakawé: Laguna del Alar" loading="lazy" decoding="async">
+            <figcaption class="media-frame__cap">Laguna del Alar</figcaption>
+          </figure>
+        </div>
+      </article>
+      </div>
+      </div>
+    </section>
+
+    <!-- 7. Contacto y Footer -->
+    <section class="contact-section" id="contacto" aria-labelledby="contact-heading">
+      <div class="contact-rule" aria-hidden="true"><i>+</i></div>
+
+      <div class="contact-inner">
+        <h2 class="display-heading crimson-text" id="contact-heading" data-reveal>HABLEMOS</h2>
+        <p class="contact-subtitle" data-reveal>
+          Disponible para prácticas profesionales, colaboraciones y proyectos freelance.
+        </p>
+
+        <div class="contact-actions" data-reveal style="--d: 100ms">
+          <div class="contact-email-pair">
+            <a class="btn-solid btn-solid--wine btn-solid--lg" href="mailto:dsantiago2402@gmail.com">
+              <span>dsantiago2402@gmail.com</span>
+              <span class="btn-arrow" aria-hidden="true">↗</span>
+            </a>
+            <button
+              type="button"
+              class="btn-copy"
+              id="copy-email-btn"
+              data-copy="dsantiago2402@gmail.com"
+              aria-label="Copiar correo dsantiago2402@gmail.com al portapapeles">
+              <span class="btn-copy__label">COPIAR CORREO</span>
+            </button>
+          </div>
+
+          <a
+            class="btn-solid btn-solid--bone btn-solid--lg"
+            href="https://wa.me/573223575651"
+            target="_blank"
+            rel="noopener">
+            <span>WhatsApp: +57 322 357 5651</span>
+            <span class="btn-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <span class="sr-only" id="copy-status" aria-live="polite"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__copy">© 2026 David Santiago García Montenegro — Bogotá, Colombia</p>
+      <a class="site-footer__top" href="#inicio">VOLVER ARRIBA ↑</a>
+    </div>
+  </footer>
+
+  <!-- Modal Editorial Limpio para los 4 Casos de Estudio (<dialog> nativo) -->
+  <dialog class="case-dialog" id="case-modal" closedby="any" aria-labelledby="case-modal-title">
+    <div class="case-dialog__shell">
+      <header class="case-dialog__header">
+        <span class="mono-meta" id="case-modal-meta">CASO 01</span>
+        <div class="case-dialog__nav">
+          <button type="button" class="pill-outline case-dialog__nav-btn" id="case-prev" aria-label="Proyecto anterior">←</button>
+          <button type="button" class="pill-outline case-dialog__nav-btn" id="case-next" aria-label="Siguiente proyecto">→</button>
+          <button type="button" class="pill-outline case-dialog__close" id="case-close" aria-label="Cerrar caso de estudio" autofocus>
+            <span>CERRAR ×</span>
+          </button>
+        </div>
+      </header>
+      <div class="case-dialog__body" id="case-modal-body"></div>
+    </div>
+  </dialog>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
