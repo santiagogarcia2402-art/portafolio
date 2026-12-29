@@ -548,6 +548,7 @@
       meta: 'CASO 01 // BRANDING · IDENTIDAD VISUAL · WEB EN PRODUCCIÓN',
       title: 'G&M Gestión Legal S.A.S.',
       lead: 'Construcción integral de identidad de marca (monograma GM, tipografía editorial y paleta institucional) y desarrollo del sitio web corporativo desplegado en Vercel.',
+      role: 'Rol: Diseño de identidad visual, desarrollo front-end y despliegue en Vercel.',
       cta: { label: 'Visitar sitio en vivo →', href: 'https://gm-gestion-legal.vercel.app/' },
       swatches: [
         { hex: '#082a46', name: 'Azul marino principal' },
@@ -576,7 +577,8 @@
       id: 'quickplay',
       meta: 'CASO 02 // BRANDING · IDENTIDAD VISUAL · UX/UI · PROTOTIPO',
       title: 'QuickPlay',
-      lead: 'Construcción completa de identidad de marca desde cero (logotipo oficial, paleta #f9da12 / #070807 / #f7f7f7 y sistema visual) junto con el prototipo UX/UI de plataforma que recomienda videojuegos según el tiempo disponible semanal del usuario (2H, 6H, 15H+).',
+      lead: 'Construcción integral de identidad de marca desde cero (logotipo, paleta de alto contraste en amarillo, negro y blanco hueso, y sistema visual) junto con el prototipo UX/UI que recomienda videojuegos según el tiempo semanal disponible (2H, 6H, 15H+).',
+      role: 'Rol: Branding, dirección visual y prototipado interactivo en Figma.',
       cta: {
         label: 'Ver prototipo en Figma →',
         href: 'https://www.figma.com/proto/ikFDzVA7LcrRYB8jirYChm?node-id=0-1&t=iFcuNgpwkoLhrsOB-6',
@@ -589,7 +591,7 @@
       cols: [
         {
           heading: 'Identidad de Marca desde Cero',
-          text: 'Creación integral del logotipo oficial, sistema cromático en alto contraste (#f9da12, #070807 y #f7f7f7), iconografía y piezas promocionales coherentes para producto digital.',
+          text: 'Creación integral del logotipo oficial, sistema cromático en alto contraste, iconografía y piezas promocionales coherentes para producto digital.',
         },
         {
           heading: 'Prototipo UX/UI',
@@ -612,8 +614,8 @@
     {
       id: 'motion',
       meta: 'CASO 03 // MOTION GRAPHICS · 53.250 VISTAS ACUMULADAS',
-      title: 'Motion Graphics Deportivos',
-      lead: 'Proyecto personal creado para redes sociales —especialmente TikTok— con el objetivo de practicar composición, ritmo y animación en video corto. Tuvo un gran impacto orgánico, alcanzando 53.250 vistas acumuladas entre las 3 piezas publicadas.',
+      title: 'Motion Graphics y Edición de Video',
+      lead: 'Producción de piezas verticales y edición dinámica para redes sociales —tanto de temática deportiva como de otros sectores— enfocadas en ritmo, composición y retención. Las 3 piezas destacadas acumulan 53.250 vistas orgánicas en TikTok.',
       cta: { label: 'Ver en TikTok →', href: 'https://www.tiktok.com/@operevisive7' },
       cols: [
         {
@@ -629,7 +631,7 @@
       media: [
         { type: 'video', src: 'assets/video/america%20final.mp4', cap: '01 // América Final' },
         { type: 'video', src: 'assets/video/flu%20vs%20amer_4.mp4', cap: '02 // Flu vs América' },
-        { type: 'video', src: 'assets/video/ame%20vs%20san.mp4', cap: '03 // América vs San' },
+        { type: 'video', src: 'assets/video/ame%20vs%20san.mp4', cap: '03 // América vs Santa Fe' },
       ],
     },
     {
@@ -637,6 +639,7 @@
       meta: 'CASO 04 // SOCIAL MEDIA DESIGN · PROYECTO FREELANCE',
       title: 'Nakawé — Aventura Extrema',
       lead: 'Sistematización de contenido visual para Instagram adaptándome a una identidad de marca heredada para una empresa de turismo de aventura.',
+      role: 'Rol: Diseño de piezas y sistematización visual de grillas para Instagram.',
       cols: [
         {
           heading: 'Contexto y Desafío',
@@ -779,10 +782,15 @@
       })
       .join('');
 
+    const roleHtml = item.role
+      ? `<p class="work-band__deliverable" style="margin-top:10px">${item.role}</p>`
+      : '';
+
     caseModalBody.innerHTML = `
       <div>
         <h1 class="case-dialog__title" id="case-modal-title">${item.title}</h1>
         <p class="case-dialog__lead">${item.lead}</p>
+        ${roleHtml}
         ${swatchesHtml}
         ${ctaHtml}
       </div>
@@ -895,7 +903,7 @@
     let resetTimer = 0;
 
     copyBtn.addEventListener('click', async () => {
-      const email = copyBtn.dataset.copy || 'dsantiago2402@gmail.com';
+      const email = copyBtn.dataset.copy || 'santiagogarcia2402@gmail.com';
       try {
         await copyTextSafe(email);
         copyBtn.classList.add('is-copied');
